@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "138792128141",
+    "project_id": "disha-college-app",
+    "storage_bucket": "disha-college-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138792128141:android:d2c47231276cd38b401cc4",
+        "android_client_info": {
+          "package_name": "com.example.college_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtmLhQIqSPO6_SlZNvP3CL-IMPKpc2UVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
